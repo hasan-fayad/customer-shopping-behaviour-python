@@ -1,7 +1,9 @@
 # Customer Shopping Behaviour Analysis
 
 **Course:** CST2101 Business Intelligence Programming, Algonquin College (Fall 2026)
+
 **Author:** Hasan Fayad (individual project)
+
 **Tools:** Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, SciPy, scikit-learn
 
 ## Overview
