@@ -29,4 +29,4 @@ Online stores keep records of what customers buy, how much they spend and when t
 | File | Description |
 |---|---|
 | `Fayad_Hasan_Notebook.ipynb` | Final notebook with code, charts and explanations |
-| `images/` | Chart screenshots |
+
